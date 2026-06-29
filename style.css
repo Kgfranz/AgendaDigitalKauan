@@ -1,0 +1,162 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard {
+    display: flex;
+    flex: 1;
+}
+
+aside {
+    width: 250px;
+    background-color: #1f2937;
+    padding: 30px 20px;
+    color: white;
+}
+
+aside h2 {
+    color: white;
+    margin-bottom: 30px;
+}
+
+aside nav {
+    display: flex;
+    flex-direction: column;
+}
+
+aside nav a {
+    color: #d1d5db;
+    text-decoration: none;
+    padding: 10px 0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+aside nav a:hover {
+    color: white;
+}
+
+.conteudo {
+    flex: 1;
+    padding: 40px;
+}
+
+/* Telas */
+.tela {
+    display: none;
+}
+
+.ativa {
+    display: block;
+}
+
+/* Tela Inicial */
+.inicio-card {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.texto-inicio h1 {
+    font-size: 28px;
+}
+
+.texto-inicio ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.texto-inicio ul li {
+    padding: 5px 0;
+    background: none;
+    box-shadow: none;
+}
+
+.texto-inicio a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.texto-inicio a:hover {
+    text-decoration: underline;
+}
+
+.imagem-inicio img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* Input e Botão */
+input {
+    width: 60%;
+    padding: 10px;
+    margin: 10px 0;
+    display: block;
+}
+
+button {
+    width: 63%;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #0d39b3;
+}
+
+li {
+    margin: 10px 0;
+    padding: 10px;
+    background: #e5e7eb;
+    list-style: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1f2937;
+    color: #d1d5db;
+}
+
+/* TEMA ESCURO */
+body.escuro {
+    background-color: #111827;
+    color: white;
+}
+
+body.escuro .conteudo h1 {
+    color: white;
+}
+
+body.escuro input {
+    background-color: #374151;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.escuro li {
+    background-color: #374151;
+    color: white;
+}
+
+body.escuro select {
+    background-color: #374151;
+    color: white;
+}
